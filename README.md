@@ -47,3 +47,4 @@ The `Delicious Food Recipes text` surrounded by an `h1` tag should use the `'Pla
     - Recipe data is contained in the state.
 - General Code Organization:
     - Minimal code duplication
+    - Thank you 
